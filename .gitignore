@@ -1,0 +1,25 @@
+# 忽略Python缓存文件（运行自动生成，无用）
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+
+# 忽略音频/视频临时文件（项目运行中生成）
+*.wav
+*.mp3
+*.mp4
+
+# 忽略系统垃圾文件（Windows/Mac自动生成）
+.DS_Store
+Thumbs.db
+
+# 忽略虚拟环境（本地开发用，无需共享）
+.venv/
+env/
+venv/
+
+# 忽略模型大文件（核心！不上传1.95GB模型）
+model/
+*.bin
+*.pth
+*.pt
